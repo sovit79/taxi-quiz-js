@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>택시운전자격시험 기출유형 100문제</title>
+<style>
+    #ts-taxi-wrap, #ts-taxi-wrap * {
+      box-sizing: border-box !important;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif !important;
+    }
+    #ts-taxi-wrap {
+      max-width: 820px !important;
+      margin: 0 auto !important;
+      padding: 18px !important;
+      background: #ffffff !important;
+      color: #1e293b !important;
+      border: 1px solid #e2e8f0 !important;
+      border-radius: 18px !important;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05) !important;
+      line-height: 1.6 !important;
+      text-align: left !important;
+    }
+    #ts-taxi-wrap .ts-banner {
+      background: #fffbeb !important;
+      border: 1px solid #fde68a !important;
+      color: #92400e !important;
+      border-radius: 12px !important;
+      padding: 12px 14px !important;
+      font-size: 13px !important;
+      line-height: 1.55 !important;
+      margin-bottom: 16px !important;
+    }
+    #ts-taxi-wrap .ts-banner strong {
+      color: #b45309 !important;
+      font-weight: 800 !important;
+    }
+    #ts-taxi-wrap .ts-header {
+      padding-bottom: 16px !important;
+      border-bottom: 2px solid #f1f5f9 !important;
+      margin-bottom: 16px !important;
+    }
+    #ts-taxi-wrap .ts-badges {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      gap: 6px !important;
+      margin-bottom: 8px !important;
+    }
+    #ts-taxi-wrap .ts-pill {
+      display: inline-block !important;
+      font-size: 11.5px !important;
+      font-weight: 800 !important;
+      padding: 3px 10px !important;
+      border-radius: 999px !important;
+    }
+    #ts-taxi-wrap .ts-pill-blue { background: #dbeafe !important; color: #1d4ed8 !important; }
+    #ts-taxi-wrap .ts-pill-green { background: #d1fae5 !important; color: #047857 !important; }
+    #ts-taxi-wrap .ts-title {
+      margin: 0 0 6px 0 !important;
+      font-size: 22px !important;
+      font-weight: 800 !important;
+      color: #0f172a !important;
+      letter-spacing: -0.02em !important;
+      line-height: 1.35 !important;
+    }
+    #ts-taxi-wrap .ts-subtitle {
+      margin: 0 !important;
+      font-size: 13px !important;
+      color: #64748b !important;
+    }
+    #ts-taxi-wrap .ts-controls {
+      background: #f8fafc !important;
+      border: 1px solid #e2e8f0 !important;
+      border-radius: 14px !important;
+      padding: 14px !important;
+      margin-bottom: 18px !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 12px !important;
+    }
+    #ts-taxi-wrap .ts-mode-row {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      gap: 8px !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+    }
+    #ts-taxi-wrap .ts-mode-group {
+      display: inline-flex !important;
+      background: #e2e8f0 !important;
+      padding: 4px !important;
+      border-radius: 11px !important;
+      gap: 4px !important;
+      flex-wrap: wrap !important;
+    }
+    #ts-taxi-wrap .ts-mode-btn {
+      border: none !important;
+      background: transparent !important;
+      color: #475569 !important;
+      font-size: 12.5px !important;
+      font-weight: 700 !important;
+      padding: 8px 12px !important;
+      border-radius: 8px !important;
+      cursor: pointer !important;
+      transition: all 0.15s ease !important;
+    }
+    #ts-taxi-wrap .ts-mode-btn.active {
+      background: #2563eb !important;
+      color: #ffffff !important;
+      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.3) !important;
+    }
+    #ts-taxi-wrap .ts-reset-btn {
+      border: 1px solid #cbd5e1 !important;
+      background: #ffffff !important;
+      color: #334155 !important;
+      font-size: 12px !important;
+      font-weight: 700 !important;
+      padding: 7px 12px !important;
+      border-radius: 9px !important;
+      cursor: pointer !important;
+    }
+    #ts-taxi-wrap .ts-reset-btn:hover { background: #f1f5f9 !important; }
+    #ts-taxi-wrap .ts-tabs {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      gap: 6px !important;
+    }
+    #ts-taxi-wrap .ts-tab {
+      border: 1px solid #e2e8f0 !important;
+      background: #ffffff !important;
+      color: #334155 !important;
+      font-size: 12.5px !important;
+      font-weight: 700 !important;
+      padding: 6px 11px !important;
+      border-radius: 9px !important;
+      cursor: pointer !important;
+    }
+    #ts-taxi-wrap .ts-tab.active {
+      background: #0f172a !important;
+      color: #ffffff !important;
+      border-color: #0f172a !important;
+    }
+    #ts-taxi-wrap .ts-search-row {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      gap: 8px !important;
+      align-items: center !important;
+    }
+    #ts-taxi-wrap .ts-search-input {
+      flex: 1 1 220px !important;
+      padding: 9px 12px !important;
+      border: 1px solid #cbd5e1 !important;
+      border-radius: 10px !important;
+      font-size: 13px !important;
+      background: #ffffff !important;
+      color: #0f172a !important;
+      outline: none !important;
+    }
+    #ts-taxi-wrap .ts-search-input:focus {
+      border-color: #2563eb !important;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15) !important;
+    }
+    #ts-taxi-wrap .ts-wrong-label {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+      padding: 8px 12px !important;
+      border: 1px solid #cbd5e1 !important;
+      border-radius: 10px !important;
+      background: #ffffff !important;
+      font-size: 12.5px !important;
+      font-weight: 700 !important;
+      color: #334155 !important;
+      cursor: pointer !important;
+      user-select: none !important;
+    }
+    #ts-taxi-wrap .ts-scoreboard {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 8px !important;
+      padding-top: 10px !important;
+      border-top: 1px solid #e2e8f0 !important;
+      font-size: 12.5px !important;
+      color: #475569 !important;
+    }
+    #ts-taxi-wrap .ts-score-nums {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      gap: 10px !important;
+      align-items: center !important;
+    }
+    #ts-taxi-wrap .ts-pass-badge {
+      padding: 3px 10px !important;
+      border-radius: 999px !important;
+      font-size: 11.5px !important;
+      font-weight: 800 !important;
+      background: #e2e8f0 !important;
+      color: #475569 !important;
+    }
+    #ts-taxi-wrap .ts-pass-badge.pass { background: #d1fae5 !important; color: #047857 !important; }
+    #ts-taxi-wrap .ts-pass-badge.fail { background: #ffe4e6 !important; color: #be123c !important; }
+
+    /* 문제 카드 */
+    #ts-taxi-wrap .ts-list {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 14px !important;
+    }
+    #ts-taxi-wrap .ts-card {
+      background: #ffffff !important;
+      border: 1px solid #e2e8f0 !important;
+      border-radius: 14px !important;
+      padding: 16px !important;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03) !important;
+    }
+    #ts-taxi-wrap .ts-card-top {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 8px !important;
+      margin-bottom: 10px !important;
+    }
+    #ts-taxi-wrap .ts-card-meta {
+      display: flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+    }
+    #ts-taxi-wrap .ts-qnum {
+      background: #0f172a !important;
+      color: #ffffff !important;
+      font-size: 12px !important;
+      font-weight: 800 !important;
+      padding: 3px 9px !important;
+      border-radius: 7px !important;
+    }
+    #ts-taxi-wrap .ts-cat {
+      font-size: 11.5px !important;
+      font-weight: 800 !important;
+      padding: 3px 9px !important;
+      border-radius: 999px !important;
+    }
+    #ts-taxi-wrap .ts-cat-law { background: #e0e7ff !important; color: #3730a3 !important; }
+    #ts-taxi-wrap .ts-cat-safe { background: #e0f2fe !important; color: #0369a1 !important; }
+    #ts-taxi-wrap .ts-cat-svc { background: #ccfbf1 !important; color: #0f766e !important; }
+    #ts-taxi-wrap .ts-cat-geo { background: #f3e8ff !important; color: #6b21a8 !important; }
+
+    #ts-taxi-wrap .ts-qtext {
+      margin: 0 0 12px 0 !important;
+      font-size: 15px !important;
+      font-weight: 700 !important;
+      color: #0f172a !important;
+      line-height: 1.5 !important;
+    }
+    #ts-taxi-wrap .ts-options {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 7px !important;
+    }
+    #ts-taxi-wrap .ts-opt {
+      width: 100% !important;
+      text-align: left !important;
+      padding: 10px 12px !important;
+      border-radius: 10px !important;
+      border: 1px solid #e2e8f0 !important;
+      background: #ffffff !important;
+      color: #1e293b !important;
+      font-size: 13.5px !important;
+      line-height: 1.45 !important;
+      display: flex !important;
+      align-items: flex-start !important;
+      justify-content: space-between !important;
+      gap: 8px !important;
+      cursor: pointer !important;
+      transition: background 0.12s ease, border-color 0.12s ease !important;
+    }
+    #ts-taxi-wrap .ts-opt:hover:not(:disabled) {
+      background: #eff6ff !important;
+      border-color: #60a5fa !important;
+    }
+    #ts-taxi-wrap .ts-opt:disabled {
+      cursor: default !important;
+    }
+    #ts-taxi-wrap .ts-opt-left {
+      display: flex !important;
+      align-items: flex-start !important;
+      gap: 7px !important;
+    }
+    #ts-taxi-wrap .ts-opt-num {
+      font-weight: 800 !important;
+      flex-shrink: 0 !important;
+    }
+    /* 정답 / 오답 스타일 */
+    #ts-taxi-wrap .ts-opt.is-correct {
+      background: #ecfdf5 !important;
+      border-color: #34d399 !important;
+      color: #064e3b !important;
+      font-weight: 700 !important;
+    }
+    #ts-taxi-wrap .ts-opt.is-wrong-study {
+      background: #fff1f2 !important;
+      border-color: #fecdd3 !important;
+      color: #64748b !important;
+    }
+    #ts-taxi-wrap .ts-opt.is-wrong-picked {
+      background: #fff1f2 !important;
+      border-color: #f43f5e !important;
+      color: #881337 !important;
+      font-weight: 700 !important;
+    }
+    #ts-taxi-wrap .ts-opt.is-dim {
+      background: #f8fafc !important;
+      border-color: #e2e8f0 !important;
+      color: #94a3b8 !important;
+    }
+    #ts-taxi-wrap .ts-tag {
+      flex-shrink: 0 !important;
+      font-size: 11px !important;
+      font-weight: 800 !important;
+      padding: 2px 8px !important;
+      border-radius: 6px !important;
+      white-space: nowrap !important;
+    }
+    #ts-taxi-wrap .ts-tag-ok { background: #059669 !important; color: #ffffff !important; }
+    #ts-taxi-wrap .ts-tag-no { background: #ffe4e6 !important; color: #e11d48 !important; }
+    #ts-taxi-wrap .ts-tag-picked-no { background: #e11d48 !important; color: #ffffff !important; }
+
+    #ts-taxi-wrap .ts-exp {
+      margin-top: 11px !important;
+      padding: 11px 13px !important;
+      background: #f8fafc !important;
+      border: 1px solid #e2e8f0 !important;
+      border-radius: 10px !important;
+      font-size: 13px !important;
+      color: #334155 !important;
+      line-height: 1.55 !important;
+    }
+    #ts-taxi-wrap .ts-exp strong {
+      color: #1d4ed8 !important;
+      font-weight: 800 !important;
+    }
+    #ts-taxi-wrap .ts-empty {
+      text-align: center !important;
+      padding: 40px 16px !important;
+      color: #64748b !important;
+      font-size: 14px !important;
+      font-weight: 700 !important;
+      background: #f8fafc !important;
+      border: 1px dashed #cbd5e1 !important;
+      border-radius: 14px !important;
+    }
+    #ts-taxi-wrap .ts-footer-note {
+      margin-top: 20px !important;
+      padding-top: 12px !important;
+      border-top: 1px solid #e2e8f0 !important;
+      text-align: center !important;
+      font-size: 12px !important;
+      color: #94a3b8 !important;
+    }
+    @media (max-width: 600px) {
+      #ts-taxi-wrap { padding: 12px !important; border-radius: 12px !important; }
+      #ts-taxi-wrap .ts-title { font-size: 18px !important; }
+      #ts-taxi-wrap .ts-qtext { font-size: 14px !important; }
+      #ts-taxi-wrap .ts-opt { font-size: 13px !important; padding: 9px 10px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0;background:#f1f5f9;">
+<div id="ts-taxi-wrap">
+      <div class="ts-banner">
+        <strong>※ 안내:</strong> 한국교통안전공단(TS) 택시운전자격시험 CBT 실제 출제 기준(법규 30·안전운행 30·운송서비스 25·서울 지리 15)을 반영한 기출유형 100문항 연습문제입니다. (CBT 문제은행 비공개 시험 특성상 실제 시험 원문은 아니며 최신 출제유형 학습용입니다.)
+      </div>
+
+      <div class="ts-header">
+        <div class="ts-badges">
+          <span class="ts-pill ts-pill-blue">TS 한국교통안전공단 대비</span>
+          <span class="ts-pill ts-pill-green">총 100문항 · 4지선다 · 60점 이상 합격</span>
+        </div>
+        <h2 class="ts-title">택시운전자격시험 기출유형 100문제</h2>
+        <p class="ts-subtitle">정답·오답 즉시 확인 모드와 실전 풀이 모드를 전환하며 학습해 보세요.</p>
+      </div>
+
+      <div class="ts-controls">
+        <div class="ts-mode-row">
+          <div class="ts-mode-group">
+            <button type="button" class="ts-mode-btn active" data-ts-mode="study">정답·오답 즉시 확인</button>
+            <button type="button" class="ts-mode-btn" data-ts-mode="test">실전 풀이 모드</button>
+          </div>
+          <button type="button" class="ts-reset-btn" id="tsBtnReset">풀이 초기화</button>
+        </div>
+
+        <div class="ts-tabs" id="tsCatTabs">
+          <button type="button" class="ts-tab active" data-ts-cat="ALL">전체 (100)</button>
+          <button type="button" class="ts-tab" data-ts-cat="법규">법규 (30)</button>
+          <button type="button" class="ts-tab" data-ts-cat="안전운행">안전운행 (30)</button>
+          <button type="button" class="ts-tab" data-ts-cat="운송서비스">운송서비스 (25)</button>
+          <button type="button" class="ts-tab" data-ts-cat="서울 지리">지리 (15)</button>
+        </div>
+
+        <div class="ts-search-row">
+          <input type="text" class="ts-search-input" id="tsSearchInput" placeholder="키워드 검색 (예: 수막현상, 12대 중과실, 한강, 승차거부...)" />
+          <label class="ts-wrong-label">
+            <input type="checkbox" id="tsWrongOnly" />
+            <span>오답만 보기</span>
+          </label>
+        </div>
+
+        <div class="ts-scoreboard">
+          <div class="ts-score-nums">
+            <span>표시: <strong id="tsStatVisible">100</strong>문항</span>
+            <span>풀이: <strong id="tsStatAnswered">0</strong>/100</span>
+            <span style="color:#047857 !important;">정답: <strong id="tsStatCorrect">0</strong></span>
+            <span style="color:#be123c !important;">오답: <strong id="tsStatWrong">0</strong></span>
+          </div>
+          <div style="display:flex !important; align-items:center !important; gap:8px !important;">
+            <strong>점수: <span id="tsStatScore" style="color:#1d4ed8 !important;">0</span> / 100점</strong>
+            <span class="ts-pass-badge" id="tsPassBadge">미응시 (60점 합격)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ts-list" id="tsQuestionList"></div>
+      <div class="ts-empty" id="tsEmptyState" style="display:none !important;">
+        조건에 해당하는 문제가 없습니다. 검색어나 필터를 변경해 보세요.
+      </div>
+
+      <div class="ts-footer-note">
+        택시운전자격시험 기출유형 100문제 · 최신 법규 및 출제기준 반영
+      </div>
+    </div>
+<script>
+  (function () {
+    const TS_QUESTIONS = [
+      // ==================== [1~30] 교통 및 여객자동차 운수사업 법규 ====================
+      { id: 1, category: "법규", question: "여객자동차 운수사업법상 택시운송사업의 종류 중 '개인택시운송사업'의 면허를 받기 위한 기본 요건으로 옳은 것은?", options: ["운전면허 취득 후 1년 이상 무사고 운전 경력", "사업용 또는 비사업용 자동차를 5년 이상 무사고로 운전하고 교통안전교육을 이수한 자", "만 18세 이상으로 제2종 보통면허를 보유한 자", "택시운전자격 취득 후 경력 없이 즉시 면허 신청 가능"], answer: 1, explanation: "개인택시운송사업 양수·면허 요건은 5년 이상 무사고 운전 경력과 한국교통안전공단의 교통안전교육 이수 등이 요구됩니다." },
+      { id: 2, category: "법규", question: "택시운전자격을 취득하기 위한 응시 자격 요건으로 옳지 않은 것은?", options: ["제1종 또는 제2종 보통면허 이상을 소지하고 있을 것", "운전경력이 1년 이상일 것", "만 20세 이상일 것", "반드시 제1종 대형면허를 소지하고 있을 것"], answer: 3, explanation: "택시운전자격시험은 만 20세 이상, 제1종 또는 제2종 보통면허 이상 소지, 운전경력 1년 이상이면 응시할 수 있으며 대형면허는 필수 요건이 아닙니다." },
+      { id: 3, category: "법규", question: "교통사고처리 특례법상 '12대 중과실'에 해당하지 않는 것은?", options: ["신호 또는 지시 위반", "중앙선 침범", "어린이보호구역 안전운전의무 위반", "안전거리 미확보로 인한 추돌 사고"], answer: 3, explanation: "안전거리 미확보는 12대 중과실에 포함되지 않습니다. 신호위반, 중앙선 침범, 어린이보호구역 사고 등은 12대 중과실에 해당합니다." },
+      { id: 4, category: "법규", question: "도로교통법상 음주운전 단속 기준(혈중알코올농도)으로 옳은 것은?", options: ["0.01% 이상", "0.03% 이상", "0.05% 이상", "0.08% 이상"], answer: 1, explanation: "도로교통법상 혈중알코올농도 0.03% 이상이면 음주운전(면허정지 기준)에 해당하며, 0.08% 이상은 면허취소 기준입니다." },
+      { id: 5, category: "법규", question: "여객자동차 운수사업법상 택시운전자격이 '필수적으로 취소'되는 사유가 아닌 것은?", options: ["거짓이나 그 밖의 부정한 방법으로 자격을 취득한 경우", "운전면허가 취소된 경우", "성폭력범죄 등 특정 강력범죄로 금고 이상의 형이 확정된 경우", "경미한 주정차 위반으로 과태료를 1회 부과받은 경우"], answer: 3, explanation: "단순 주정차 위반 1회는 자격취소 사유가 아닙니다. 부정 취득, 운전면허 취소, 특정 강력범죄 형 확정 등은 필수적 자격취소 사유입니다." },
+      { id: 6, category: "법규", question: "도로교통법상 어린이보호구역(스쿨존) 내의 통행속도 제한 기준으로 옳은 것은?", options: ["시속 20km 이내", "시속 30km 이내", "시속 40km 이내", "시속 50km 이내"], answer: 1, explanation: "어린이보호구역에서는 원칙적으로 시속 30km 이내로 서행하여야 합니다." },
+      { id: 7, category: "법규", question: "택시운송사업의 발전에 관한 법률(택시발전법)상 운송사업자가 택시운수종사자에게 전가해서는 안 되는 비용으로 옳은 것은?", options: ["차량 구입비, 유류비, 세차비, 교통사고 처리비", "운수종사자의 개인 식대", "운수종사자의 개인 통신비", "운수종사자의 개인 건강검진비"], answer: 0, explanation: "택시발전법 제12조에 따라 운송사업자는 택시 구입비, 유류비, 세차비, 교통사고 처리비 등을 운수종사자에게 부담시켜서는 안 됩니다." },
+      { id: 8, category: "법규", question: "도로교통법상 교차로에서 우회전할 때의 올바른 통행 방법으로 옳은 것은?", options: ["전방 차량신호가 적색이어도 보행자가 없으면 일시정지 없이 통과한다.", "전방 차량신호가 적색인 경우 정지선·횡단보도 및 교차로 직전에서 일시정지한 후 우회전한다.", "우회전 신호등이 적색이어도 보행자가 없으면 우회전할 수 있다.", "횡단보도에 보행자가 통행하려고 하더라도 먼저 진입하면 통과할 수 있다."], answer: 1, explanation: "전방 차량신호가 적색일 때는 반드시 일시정지 후 보행자 유무를 확인하고 우회전해야 하며, 우회전 신호등이 설치된 곳에서는 녹색 화살표 신호에만 우회전할 수 있습니다." },
+      { id: 9, category: "법규", question: "도로교통법상 주·정차가 모두 금지되는 장소에 해당하지 않는 것은?", options: ["교차로의 가장자리나 도로의 모퉁이로부터 5m 이내인 곳", "횡단보도 및 횡단보도로부터 10m 이내인 곳", "버스정류소 표지판으로부터 10m 이내인 곳", "소방용수시설로부터 20m 떨어진 일반 도로변(금지표시 없음)"], answer: 3, explanation: "소방용수시설·비상소화장치 등으로부터는 5m 이내인 곳이 주정차 금지구역입니다." },
+      { id: 10, category: "법규", question: "여객자동차 운수사업법상 택시운수종사자가 승차거부로 2년 이내에 3회 적발된 경우 받을 수 있는 행정처분은?", options: ["경고 처분", "과태료 10만 원", "자격정지 30일", "택시운전자격 취소"], answer: 3, explanation: "승차거부 삼진아웃제에 따라 2년 이내 3회 위반 시 택시운전자격이 취소되고 과태료 60만 원이 부과됩니다." },
+      { id: 11, category: "법규", question: "도로교통법상 일반도로(편도 2차로 이상)에서 별도의 속도표지가 없을 때 승용자동차의 법정 최고속도는?", options: ["시속 50km", "시속 60km", "시속 70km", "시속 80km"], answer: 3, explanation: "일반도로 편도 1차로는 시속 60km, 편도 2차로 이상은 시속 80km가 법정 최고속도입니다. (단, 도심부 안전속도 5030 구간은 표지판에 따름)" },
+      { id: 12, category: "법규", question: "도로교통법상 고속도로(편도 2차로 이상)에서 승용자동차의 법정 최저속도는?", options: ["시속 30km", "시속 40km", "시속 50km", "시속 60km"], answer: 2, explanation: "편도 2차로 이상 고속도로의 법정 최저속도는 시속 50km입니다." },
+      { id: 13, category: "법규", question: "도로교통법상 운전 중 휴대전화 사용에 관한 설명으로 옳은 것은?", options: ["신호 대기 중 정지 상태에서는 사용할 수 있다.", "주행 중에도 문자메시지 확인은 허용된다.", "핸즈프리 장치를 사용해도 무조건 처벌받는다.", "긴급자동차 운전 중에도 절대 사용할 수 없다."], answer: 0, explanation: "자동차가 정지하고 있는 경우, 긴급자동차를 운전하는 경우, 핸즈프리 등 손을 사용하지 않는 장치 이용 시에는 예외적으로 허용됩니다." },
+      { id: 14, category: "법규", question: "교통사고처리 특례법상 종합보험에 가입되어 있더라도 형사처벌(공소제기)을 면할 수 없는 경우가 아닌 것은?", options: ["피해자가 사망한 경우", "사고 후 구호조치 없이 도주(뺑소니)한 경우", "음주측정을 거부한 경우", "단순 물적 피해(대물)만 발생한 경미한 접촉사고"], answer: 3, explanation: "단순 물적 피해만 발생한 사고는 종합보험 가입 시 공소권 없음으로 처리됩니다. 사망, 뺑소니, 음주측정 거부, 중상해, 12대 중과실은 형사처벌 대상입니다." },
+      { id: 15, category: "법규", question: "도로교통법상 모든 도로에서 자동차 탑승자의 안전띠 착용 의무에 대한 설명으로 옳은 것은?", options: ["고속도로에서만 전 좌석 안전띠를 착용하면 된다.", "일반도로에서는 앞좌석만 착용하면 된다.", "모든 도로에서 운전자는 물론 전 좌석 동승자도 안전띠를 착용해야 한다.", "택시 뒷좌석 승객은 안전띠 착용 의무가 없다."], answer: 2, explanation: "도로교통법 개정으로 모든 도로에서 전 좌석 안전띠 착용이 의무화되어 있으며, 택시 운전자는 승객에게 착용을 안내해야 합니다." },
+      { id: 16, category: "법규", question: "여객자동차 운수사업법상 택시운수종사자가 운수종사자 보수교육을 정당한 사유 없이 이수하지 않은 경우의 조치는?", options: ["즉시 운전면허 취소", "과태료 부과 대상", "징역 1년 이하 처벌", "아무런 제재 없음"], answer: 1, explanation: "운수종사자가 법정 보수교육을 정당한 사유 없이 받지 않으면 과태료 부과 대상이 됩니다." },
+      { id: 17, category: "법규", question: "도로교통법상 긴급자동차(구급차·소방차 등)가 접근할 때 일반 차량 운전자의 올바른 행동은?", options: ["교차로 안이라면 즉시 그 자리에 급정지한다.", "교차로를 피해 도로의 우측 가장자리로 일시정지하여 진로를 양보한다.", "속도를 높여 긴급자동차보다 먼저 교차로를 통과한다.", "비상등을 켜고 1차로로 계속 주행한다."], answer: 1, explanation: "교차로나 그 부근에서는 교차로를 피하여 도로의 우측 가장자리에 일시정지하여 긴급자동차가 우선 통행할 수 있도록 양보해야 합니다." },
+      { id: 18, category: "법규", question: "도로교통법상 앞지르기가 금지되는 장소에 해당하지 않는 것은?", options: ["교차로", "터널 안", "다리 위", "점선 차선이 그어진 편도 2차로 직선 일반도로"], answer: 3, explanation: "교차로, 터널 안, 다리 위, 도로의 구부러진 곳, 비탈길의 고갯마루 부근 등은 앞지르기 금지 장소입니다." },
+      { id: 19, category: "법규", question: "여객자동차 운수사업법상 택시운송사업의 사업구역을 벗어나 영업하는 행위(사업구역 외 영업)에 대한 설명으로 옳은 것은?", options: ["어느 지역에서나 자유롭게 승객을 태울 수 있다.", "사업구역 밖으로 승객을 태우고 간 뒤, 돌아오는 길에 자기 사업구역으로 가는 승객을 태우는 것(귀로영업)은 예외적으로 허용된다.", "서울 택시가 인천에서 인천 시내로 가는 승객을 태우는 것도 허용된다.", "사업구역 외 영업은 과태료 대상이 아니다."], answer: 1, explanation: "사업구역 외에서 승객을 태워 자기 사업구역으로 돌아오는 '귀로영업'은 예외적으로 허용되지만, 타 지역 내 영업은 불법입니다." },
+      { id: 20, category: "법규", question: "도로교통법상 황색 점멸신호가 켜진 교차로에서의 올바른 통행 방법은?", options: ["반드시 정지선 앞에서 일시정지한 후 출발한다.", "다른 교통 또는 안전표지에 주의하면서 서행하여 진행할 수 있다.", "신호가 없으므로 최고속도로 통과한다.", "우회전만 가능하고 직진은 금지된다."], answer: 1, explanation: "황색 점멸신호는 서행, 적색 점멸신호는 일시정지 후 안전 확인하고 진행해야 합니다." },
+      { id: 21, category: "법규", question: "도로교통법상 보복운전(특수협박·특수폭행 등)으로 형사 입건되어 구속될 경우의 행정처분은?", options: ["벌점 10점", "면허정지 30일", "운전면허 취소", "범칙금 5만 원"], answer: 2, explanation: "보복운전으로 구속 시 운전면허 취소, 불구속 입건 시 벌점 100점(면허정지 100일)의 행정처분을 받게 됩니다." },
+      { id: 22, category: "법규", question: "여객자동차 운수사업법상 택시 미터기를 임의로 조작하거나 검정을 받지 않고 사용한 경우의 처벌은?", options: ["단순 주의 조치", "자격정지 또는 취소 및 형사처벌·과징금 대상", "승객이 동의하면 문제없음", "야간 할증 시간대에는 허용됨"], answer: 1, explanation: "미터기 미사용, 미검정 또는 임의 조작은 부당요금 징수 및 중대 법규 위반으로 엄중한 행정처분과 형사처벌 대상입니다." },
+      { id: 23, category: "법규", question: "도로교통법상 횡단보도에 보행자가 통행하고 있거나 '통행하려고 하는 때' 운전자의 의무는?", options: ["경적을 울려 보행자를 멈추게 한 뒤 통과한다.", "횡단보도 앞(정지선)에서 일시정지하여 보행자의 횡단을 방해하지 않아야 한다.", "보행자가 아직 도로에 발을 내딛지 않았으므로 서행하며 통과한다.", "비상등을 켜고 통과한다."], answer: 1, explanation: "도로교통법 제27조에 따라 보행자가 통행하고 있거나 통행하려고 하는 때에는 반드시 일시정지해야 합니다." },
+      { id: 24, category: "법규", question: "도로교통법상 주간에 운전 중 터널 안을 통과할 때 등화장치 사용법으로 옳은 것은?", options: ["낮이므로 등화를 켤 필요가 없다.", "전조등·차폭등·미등 및 번호등을 켜야 한다.", "비상점멸등만 켜고 주행한다.", "상향등(하이빔)을 상시 켜고 주행한다."], answer: 1, explanation: "터널 안이나 안개·비·눈 등으로 시야가 불량한 곳에서는 주간에도 전조등과 미등 등을 켜야 합니다." },
+      { id: 25, category: "법규", question: "자동차관리법상 사업용 승용자동차(택시)의 정기검사 유효기간으로 옳은 것은?", options: ["최초 2년, 이후 1년마다", "최초 4년, 이후 2년마다", "매 6개월마다", "최초 3년, 이후 2년마다"], answer: 0, explanation: "사업용 승용자동차(택시)는 신차 등록 후 최초 2년, 이후 매 1년마다 정기검사를 받아야 합니다." },
+      { id: 26, category: "법규", question: "도로교통법상 승합자동차가 아닌 택시(승용자동차)가 고속도로 버스전용차로를 통행할 수 있는 경우는?", options: ["승객이 4명 탑승한 경우", "모범택시인 경우", "어떠한 경우에도 통행할 수 없다(긴급상황 등 법정 예외 제외).", "야간 시간대(22시~06시)에는 통행 가능하다."], answer: 2, explanation: "고속도로 버스전용차로는 9인승 이상 승합자동차(6명 이상 탑승 시) 등이 통행할 수 있으며, 일반 택시(승용차)는 통행할 수 없습니다." },
+      { id: 27, category: "법규", question: "도로교통법상 철길건널목을 통과할 때의 올바른 방법은?", options: ["경보기가 울리기 시작하면 빠르게 가속하여 통과한다.", "건널목 직전에서 일시정지하여 안전을 확인한 후 통과한다.", "기어를 중립으로 놓고 탄력 주행으로 통과한다.", "선행 차와 바짝 붙어 함께 통과한다."], answer: 1, explanation: "철길건널목 앞에서는 반드시 일시정지하여 좌우 안전을 확인한 후, 변속기 조작 없이 저단 기어로 신속히 통과해야 합니다." },
+      { id: 28, category: "법규", question: "여객자동차 운수사업법상 택시운수종사자가 운행 중 준수해야 할 복장 및 차량 청결 의무로 옳은 것은?", options: ["차량 내부 청결은 승객의 책임이다.", "단정한 복장을 착용하고 차량 내부를 청결하게 유지해야 한다.", "운전자 개인 취향에 따라 슬리퍼 착용 운전이 권장된다.", "차량 외부 표시등은 필요 시 가려도 된다."], answer: 1, explanation: "운수종사자는 승객에게 쾌적한 환경을 제공하기 위해 단정한 복장과 차량 청결 유지 의무를 다해야 합니다." },
+      { id: 29, category: "법규", question: "도로교통법상 운전면허 벌점이 1년간 누적 몇 점 이상이 되면 운전면허가 취소되는가?", options: ["40점 이상", "80점 이상", "121점 이상", "200점 이상"], answer: 2, explanation: "누산점수 기준 1년간 121점 이상, 2년간 201점 이상, 3년간 271점 이상이면 운전면허가 취소됩니다. (40점 이상은 면허정지)" },
+      { id: 30, category: "법규", question: "도로교통법상 어린이 통학버스가 도로에 정차하여 어린이가 승하차 중(점멸등 작동)일 때, 옆 차로를 지나는 운전자의 의무는?", options: ["서행하며 그대로 통과한다.", "어린이 통학버스에 이르기 전에 일시정지하여 안전을 확인한 후 서행한다.", "경적을 울려 주의를 준 뒤 빠르게 통과한다.", "반대편 차로로 중앙선을 넘어 추월한다."], answer: 1, explanation: "어린이 통학버스가 점멸등을 켜고 정차 중일 때는 해당 차로 및 바로 옆 차로 차량 모두 일시정지 후 안전을 확인하고 서행해야 합니다." },
+
+      // ==================== [31~60] 안전운행요령 ====================
+      { id: 31, category: "안전운행", question: "빗길 고속 주행 시 타이어와 노면 사이에 수막이 형성되어 조향 및 제동 능력을 상실하는 현상은?", options: ["베이퍼록(Vapor Lock) 현상", "페이드(Fade) 현상", "수막(Hydroplaning) 현상", "스탠딩 웨이브(Standing Wave) 현상"], answer: 2, explanation: "수막현상은 빗길 고속주행 시 타이어가 물을 배수하지 못해 노면 위로 뜨는 현상으로, 감속과 충분한 타이어 트레드 유지가 필수입니다." },
+      { id: 32, category: "안전운행", question: "긴 내리막길에서 풋브레이크를 지나치게 자주 사용하여 브레이크액이 끓어 기포가 생겨 제동력이 상실되는 현상은?", options: ["수막현상", "베이퍼록(Vapor Lock) 현상", "스탠딩 웨이브 현상", "노킹 현상"], answer: 1, explanation: "베이퍼록 현상은 브레이크액 과열로 기포가 발생해 브레이크 페달이 스펀지처럼 푹 꺼지며 제동이 안 되는 현상입니다. 엔진브레이크를 병행해야 예방됩니다." },
+      { id: 33, category: "안전운행", question: "브레이크 라이닝(패드)과 드럼(디스크) 사이의 과열로 마찰계수가 급격히 떨어져 제동력이 저하되는 현상은?", options: ["페이드(Fade) 현상", "수막현상", "오버히트 현상", "시미 현상"], answer: 0, explanation: "페이드 현상은 브레이크 패드·라이닝 과열로 마찰력이 떨어져 페달은 딱딱하게 밟히는데 차가 서지 않는 현상입니다." },
+      { id: 34, category: "안전운행", question: "타이어 공기압이 부족한 상태로 고속 주행을 할 때 타이어 접지부 뒤쪽에 물결 모양의 변형이 생겨 파열에 이르는 현상은?", options: ["베이퍼록 현상", "페이드 현상", "스탠딩 웨이브(Standing Wave) 현상", "증발현상"], answer: 2, explanation: "스탠딩 웨이브 현상은 공기압 부족 상태에서 고속 주행 시 타이어가 파도처럼 변형되다 파열되는 매우 위험한 현상입니다." },
+      { id: 35, category: "안전운행", question: "야간 운전 중 반대편 차량의 전조등 불빛으로 인해 순간적으로 중앙선 부근의 보행자가 보이지 않게 되는 현상은?", options: ["암순응 현상", "증발(현혹) 현상", "터널 시야 현상", "속도감각 마비 현상"], answer: 1, explanation: "마주 오는 차의 전조등 불빛과 내 차의 전조등 불빛이 겹치며 중앙선 부근의 보행자가 시야에서 사라지는 것처럼 보이는 현상을 증발현상이라 합니다." },
+      { id: 36, category: "안전운행", question: "고속도로 주행 중 차량 고장으로 갓길에 정차했을 때, 야간에 후방 안전삼각대(고장자동차 표지)를 설치하는 올바른 기준은?", options: ["차량 뒤쪽 10m 지점에 삼각대만 설치", "차량 뒤쪽에서 접근하는 차가 확인할 수 있는 위치(통상 100m 이상 후방)에 삼각대와 함께 야간에는 사방 500m에서 식별 가능한 불꽃신호기 등 추가 설치", "차량 앞쪽 50m 지점에 설치", "비상등만 켜고 차량 안에서 대기"], answer: 1, explanation: "고속도로 고장 시 안전삼각대 설치 및 야간 식별 장치 설치 후, 운전자와 승객은 반드시 가드레일 밖 안전지대로 대피해야 합니다." },
+      { id: 37, category: "안전운행", question: "눈길이나 빙판길에서 운전할 때 가장 안전한 운전 요령은?", options: ["급브레이크를 강하게 밟아 즉시 정지한다.", "앞차의 바퀴 자국(타이어 흔적)을 따라 저속으로 주행하고 엔진브레이크를 활용한다.", "타이어 공기압을 최대한 높여 접지 면적을 줄인다.", "커브길에서 핸들을 급격히 조작한다."], answer: 1, explanation: "눈길에서는 앞차 바퀴 자국을 따라 저속 주행하고, 급가속·급제동·급핸들을 피하며 엔진브레이크를 사용하는 것이 안전합니다." },
+      { id: 38, category: "안전운행", question: "안개가 짙게 낀 도로를 주행할 때 올바른 등화 및 운전 방법은?", options: ["상향등(하이빔)을 켜서 멀리 비춘다.", "안개등과 하향등을 켜고 차선과 가드레일을 기준 삼아 감속 주행한다.", "등화를 모두 끄고 앞차의 미등만 따라간다.", "비상등을 끄고 최고속도로 통과한다."], answer: 1, explanation: "안개길에서 상향등을 켜면 빛이 안개 입자에 반사되어 시야가 더 나빠지므로 하향등과 안개등을 켜고 감속해야 합니다." },
+      { id: 39, category: "안전운행", question: "운전 중 졸음이 쏟아질 때 가장 효과적이고 안전한 대처 방법은?", options: ["속도를 높여 긴장감을 유지한다.", "휴게소나 졸음쉼터 등 안전한 곳에 정차하여 10~20분 이상 휴식하거나 수면을 취한다.", "히터를 강하게 틀어 몸을 따뜻하게 한다.", "라디오 볼륨을 최대한 줄인다."], answer: 1, explanation: "졸음운전은 음주운전만큼 위험하므로 즉시 안전한 곳에 정차해 휴식과 환기를 취하는 것이 가장 확실한 예방법입니다." },
+      { id: 40, category: "안전운행", question: "방어운전의 3단계 원칙으로 올바르게 짝지어진 것은?", options: ["가속 → 추월 → 제동", "위험의 인지 → 위험의 예측 → 회피 행동(대응)", "경적 사용 → 상향등 점멸 → 급정지", "차로 변경 → 속도 유지 → 비상등 점등"], answer: 1, explanation: "방어운전은 도로상의 잠재적 위험을 미리 인지하고, 전개될 상황을 예측하여, 안전한 회피 행동을 취하는 것입니다." },
+      { id: 41, category: "안전운행", question: "자동차의 정지거리(Stopping Distance)에 대한 설명으로 옳은 것은?", options: ["공주거리와 제동거리를 합한 거리이다.", "브레이크를 밟은 순간부터 멈출 때까지의 거리만을 말한다.", "속도가 2배 빨라지면 제동거리도 정확히 2배 길어진다.", "노면 상태와는 무관하다."], answer: 0, explanation: "정지거리 = 공주거리(위험 인지 후 브레이크를 밟기 전까지 이동한 거리) + 제동거리(브레이크 작동 후 완전히 멈출 때까지의 거리). 속도가 2배가 되면 제동거리는 약 4배 길어집니다." },
+      { id: 42, category: "안전운행", question: "운전 중 타이어가 갑자기 펑크 났을 때의 올바른 대처 방법은?", options: ["즉시 급브레이크를 끝까지 밟는다.", "핸들을 양손으로 꽉 잡고 차체가 흔들리지 않도록 유지하면서 가속페달에서 발을 떼고 서서히 감속한다.", "펑크 난 반대 방향으로 핸들을 급격히 꺾는다.", "기어를 즉시 후진(R)으로 변속한다."], answer: 1, explanation: "타이어 펑크 시 급브레이크는 전복 위험이 크므로 핸들을 꽉 잡고 직진성을 유지하며 엔진브레이크로 서서히 감속해 갓길에 정차해야 합니다." },
+      { id: 43, category: "안전운행", question: "비 오는 날 시야가 흐릴 때(노면이 젖어 있을 때) 도로교통법상 감속 기준은?", options: ["최고속도의 100분의 10 감속", "최고속도의 100분의 20 감속", "최고속도의 100분의 30 감속", "감속 규정 없음"], answer: 1, explanation: "노면이 젖어 있거나 눈이 20mm 미만 쌓인 경우 최고속도의 20% 감속, 폭우·폭설·안개(가시거리 100m 이내)·결빙 시에는 50% 감속해야 합니다." },
+      { id: 44, category: "안전운행", question: "폭우·폭설·안개 등으로 가시거리가 100m 이내이거나 노면이 얼어붙은 경우의 감속 기준은?", options: ["최고속도의 20% 감속", "최고속도의 30% 감속", "최고속도의 50% 감속", "최고속도의 70% 감속"], answer: 2, explanation: "도로교통법 시행규칙에 따라 폭우·폭설·안개(가시거리 100m 이내), 노면 결빙, 적설 20mm 이상 시 최고속도의 50%를 감속해야 합니다." },
+      { id: 45, category: "안전운행", question: "교통사고 발생 시 운전자가 가장 먼저 해야 할 조치로 옳은 것은?", options: ["보험사에 전화하여 과실 비율을 따진다.", "즉시 정차하여 부상자 유무를 확인하고 구호조치(119 신고 등)를 실시한다.", "차량을 즉시 견인차에 맡기고 현장을 떠난다.", "상대방 운전자와 언쟁을 벌인다."], answer: 1, explanation: "사고 발생 시 즉시 정차하여 인명 피해 확인 및 구호조치, 2차 사고 예방 조치가 최우선입니다." },
+      { id: 46, category: "안전운행", question: "LPG 택시 운행 중 차내에서 가스 냄새가 심하게 날 때의 올바른 대처 방법은?", options: ["라이터로 누출 부위를 확인한다.", "안전한 곳에 정차해 시동을 끄고, 트렁크의 LPG 봄베(용기) 밸브를 잠근 뒤 창문을 열어 환기하고 정비업체에 연락한다.", "창문을 모두 닫고 에어컨을 최대로 켠다.", "가스 소진을 위해 고속으로 주행한다."], answer: 1, explanation: "LPG 누출 의심 시 화기 엄금, 시동 정지, 봄베 밸브 차단, 환기 조치가 필수입니다." },
+      { id: 47, category: "안전운행", question: "ABS(잠김 방지 브레이크 시스템)가 장착된 차량으로 급제동할 때의 올바른 페달 조작법은?", options: ["페달을 여러 번 나누어 펌핑한다.", "페달을 끝까지 강하게 계속 밟고 핸들로 장애물을 회피한다.", "진동이 느껴지면 즉시 발을 뗀다.", "주차브레이크를 함께 당긴다."], answer: 1, explanation: "ABS 작동 시 페달에 진동과 소음이 발생하지만 이는 정상 작동이므로 발을 떼지 말고 끝까지 밟은 상태에서 조향해야 합니다." },
+      { id: 48, category: "안전운행", question: "자동차 타이어의 마모 한계선(트레드 깊이) 점검 기준 중 승용차의 법정 최소 홈 깊이는?", options: ["0.5mm", "1.6mm", "5.0mm", "10.0mm"], answer: 1, explanation: "승용자동차 타이어의 법정 마모 한계는 트레드 깊이 1.6mm이며, 안전을 위해 2~3mm 수준에서 미리 교체하는 것이 좋습니다." },
+      { id: 49, category: "안전운행", question: "주행 중 엔진 냉각수 온도계 바늘이 적색(H) 영역으로 급상승(오버히트)했을 때의 올바른 조치는?", options: ["즉시 라디에이터 캡을 열어 찬물을 붓는다.", "안전한 곳에 정차하여 보닛을 열고 엔진이 충분히 식을 때까지 기다린 후 냉각수를 점검한다.", "에어컨을 최대로 켜고 계속 주행한다.", "엔진 오일을 모두 배출한다."], answer: 1, explanation: "엔진이 과열된 상태에서 라디에이터 캡을 열면 고온의 증기와 냉각수가 분출되어 심각한 화상을 입을 수 있으므로 충분히 식힌 뒤 점검해야 합니다." },
+      { id: 50, category: "안전운행", question: "커브길(굽은 도로)을 안전하게 통과하는 요령으로 옳은 것은?", options: ["커브 진입 전에 미리 충분히 감속하고, 커브를 빠져나올 때 서서히 가속한다.", "커브 한가운데에서 급브레이크를 밟는다.", "원심력을 줄이기 위해 커브 진입 시 속도를 높인다.", "기어를 중립에 두고 통과한다."], answer: 0, explanation: "원심력은 속도의 제곱에 비례하므로 커브 진입 전 직선 구간에서 미리 감속하고, 커브 탈출 시 부드럽게 가속해야 합니다." },
+      { id: 51, category: "안전운행", question: "어린이·노인 보행자가 도로변에 있을 때 운전자의 방어운전 요령으로 가장 적절한 것은?", options: ["경적을 크게 울려 보행자가 놀라 비키게 한다.", "갑자기 도로로 뛰어들 수 있다고 예측하고 충분히 감속하며 안전거리를 확보한다.", "속도를 유지한 채 중앙선 쪽으로 바짝 붙어 지나간다.", "보행자가 차를 보고 있으므로 그대로 통과한다."], answer: 1, explanation: "어린이는 돌발 행동 가능성이 높고 노인은 반응 속도가 느리므로 반드시 감속하고 일시정지할 준비를 해야 합니다." },
+      { id: 52, category: "안전운행", question: "차량의 사각지대(Blind Spot)를 줄이고 사고를 예방하기 위한 방법으로 옳지 않은 것은?", options: ["사이드미러와 룸미러를 운전자 체형에 맞게 정확히 조절한다.", "차로 변경 전 방향지시등을 켜고 고개를 살짝 돌려 측후방을 직접 확인(숄더체크)한다.", "후진 시 후방카메라만 전적으로 믿고 주변을 보지 않는다.", "대형 화물차나 버스의 옆면에 나란히 오래 주행하지 않는다."], answer: 2, explanation: "후방카메라나 센서는 보조 수단이므로 반드시 사이드미러와 육안으로 주변 장애물 및 보행자를 직접 확인해야 합니다." },
+      { id: 53, category: "안전운행", question: "자동변속기(AT) 차량을 내리막길에 주차할 때 안전을 위한 올바른 조치는?", options: ["기어를 N(중립)에 두고 주차브레이크만 채운다.", "기어를 P(주차)에 두고 주차브레이크를 확실히 채우며, 바퀴를 길 가장자리(연석) 방향으로 돌려놓는다.", "기어를 D에 두고 시동을 끈다.", "바퀴를 도로 중앙 방향으로 돌려놓는다."], answer: 1, explanation: "경사로 주차 시 P단 + 주차브레이크 + 바퀴를 연석 방향으로 조향(또는 고임목 설치)하여 미끄럼 사고를 방지해야 합니다." },
+      { id: 54, category: "안전운행", question: "운행 전 일상점검 항목 중 타이어 점검 방법으로 옳은 것은?", options: ["타이어 공기압은 고속 주행 직후 뜨거울 때 측정하는 것이 가장 정확하다.", "타이어가 식어 있는 상태(냉간 시)에서 규정 공기압과 편마모, 손상 여부를 확인한다.", "앞바퀴와 뒷바퀴의 마모 상태가 달라도 위치 교환은 불필요하다.", "못이 박혀 있으면 즉시 현장에서 빼고 운행한다."], answer: 1, explanation: "타이어 공기압은 주행 전 차가운 상태에서 측정해야 정확하며, 못이 박힌 경우 현장에서 빼면 공기가 급속히 빠지므로 그대로 정비소로 이동해야 합니다." },
+      { id: 55, category: "안전운행", question: "고속도로 터널 진입 시 밝은 곳에서 어두운 곳으로 들어가며 일시적으로 시야가 어두워지는 현상은?", options: ["명순응 현상", "암순응 현상", "수막현상", "잔상현상"], answer: 1, explanation: "밝은 곳에서 어두운 곳으로 들어갈 때 눈이 어둠에 적응하는 과정을 암순응이라 하며, 터널 진입 전 미리 감속하고 전조등을 켜야 합니다." },
+      { id: 56, category: "안전운행", question: "침수된 도로(물웅덩이)를 부득이하게 통과해야 할 때의 올바른 운전 요령은?", options: ["높은 기어로 빠르게 통과한다.", "수심이 타이어 높이의 절반 이하인지 확인한 후 저단 기어로 멈추지 말고 천천히 통과한다.", "물속에서 시동이 꺼지면 즉시 여러 번 재시동을 건다.", "통과 직후에는 브레이크를 절대 밟지 않는다."], answer: 1, explanation: "침수 구간은 저단 기어로 일정 속도로 통과해야 하며, 물속에서 시동이 꺼지면 엔진 손상(워터해머) 방지를 위해 재시동을 걸지 말아야 합니다. 통과 후에는 브레이크를 가볍게 여러 번 밟아 물기를 말려줍니다." },
+      { id: 57, category: "안전운행", question: "차량 화재 발생 시 초기 진화 및 대피 요령으로 옳은 것은?", options: ["엔진룸 화재 시 보닛을 완전히 활짝 열어 공기를 유입시킨다.", "안전한 곳에 정차해 시동을 끄고 승객을 대피시킨 뒤, 차량용 소화기로 초기 진화를 시도하거나 위험 시 즉시 119에 신고하고 대피한다.", "전기 화재에는 물을 대량으로 붓는다.", "화재가 커져도 귀중품을 꺼내기 위해 차 안으로 다시 들어간다."], answer: 1, explanation: "엔진룸 화재 시 보닛을 활짝 열면 산소가 유입되어 불길이 커질 수 있으므로 살짝 열어 소화기를 분사하되, 진화가 어려우면 즉시 대피해야 합니다." },
+      { id: 58, category: "안전운행", question: "교차로에서 좌회전할 때 맞은편에서 직진하는 차량과의 충돌을 예방하기 위한 올바른 방법은?", options: ["비보호 좌회전 구역에서는 적색 신호에도 좌회전한다.", "비보호 좌회전 구역에서는 녹색 신호일 때 맞은편 직진 차량의 통행을 방해하지 않는 범위에서 좌회전한다.", "좌회전 대기 시 핸들을 미리 왼쪽으로 꺾어 놓는다.", "교차로 중앙을 가로질러 최단거리로 급회전한다."], answer: 1, explanation: "비보호 좌회전은 녹색 신호에만 가능하며, 대기 시 핸들을 미리 꺾어두면 후방 추돌 시 반대 차로로 밀려 2차 사고 위험이 큽니다." },
+      { id: 59, category: "안전운행", question: "배터리 방전으로 점프 스타트를 실시할 때 연결 순서로 옳은 것은?", options: ["방전된 차(-) → 구원차(-) → 방전된 차(+) → 구원차(+)", "방전된 차(+) → 구원차(+) → 구원차(-) → 방전된 차의 차체 접지(금속 부위)", "순서는 전혀 상관없다.", "양극(+)과 음극(-)을 서로 교차 연결한다."], answer: 1, explanation: "점프 케이블은 빨간색(+)을 먼저 방전차→구원차 순으로 연결하고, 검은색(-)은 구원차(-)→방전차 차체 금속부(접지)에 연결합니다." },
+      { id: 60, category: "안전운행", question: "앞차와의 안전거리를 확보해야 하는 이유로 가장 적절한 것은?", options: ["연료 소비를 늘리기 위해", "앞차가 급정지하더라도 추돌을 피하고 충분한 제동 및 회피 공간을 확보하기 위해", "뒤차의 추월을 막기 위해", "차로 변경을 어렵게 만들기 위해"], answer: 1, explanation: "충분한 안전거리는 앞차의 급정지나 돌발 상황 발생 시 추돌을 예방하는 가장 기본적인 방어운전 수칙입니다." },
+
+      // ==================== [61~85] 운송서비스 ====================
+      { id: 61, category: "운송서비스", question: "여객자동차 운수사업법상 택시운수종사자의 '승차거부'에 해당하는 행위로 옳은 것은?", options: ["예약 승객을 태우기 위해 예약등을 켜고 이동 중인 경우", "단거리 이동이라는 이유로 정당한 사유 없이 승객의 탑승을 거절하는 경우", "승객이 만취하여 행선지를 전혀 말하지 못하고 보호자도 없는 경우", "차량 고장으로 운행이 불가능하여 빈차등을 끄고 정비소로 이동 중인 경우"], answer: 1, explanation: "단거리, 행선지 불만, 교대시간 임박 등을 이유로 빈차 상태에서 탑승을 거절하거나 목적지를 묻고 태우지 않는 행위는 명백한 승차거부입니다." },
+      { id: 62, category: "운송서비스", question: "택시 운행 중 '합승' 행위에 대한 설명으로 옳은 것은?", options: ["방향이 같으면 운전자가 임의로 다른 승객을 태워도 된다.", "여객자동차 운수사업법상 금지되는 불법 행위이다(법령상 허용된 플랫폼 합승 서비스 제외).", "야간 할증 시간대에는 자유롭게 합승할 수 있다.", "먼저 탄 승객이 거절해도 운전자가 요금을 할인해 주면 합승이 가능하다."], answer: 1, explanation: "일반 택시 영업에서 임의 합승은 법으로 엄격히 금지되어 있으며 과태료 및 행정처분 대상입니다." },
+      { id: 63, category: "운송서비스", question: "택시 부당요금 징수에 해당하지 않는 것은?", options: ["미터기를 사용하지 않고 임의로 요금을 요구하는 행위", "시계 외(사업구역 밖) 할증을 적용할 수 없는 구간에서 할증 버튼을 누르는 행위", "승객이 요청한 최단 경로 대신 정당한 사유 없이 먼 길로 우회하는 행위", "미터기에 정상 산출된 요금과 유료도로 통행료(실비)를 안내 후 받는 행위"], answer: 3, explanation: "정상적인 미터기 요금과 실제 발생한 유료도로 통행료(실비)를 승객에게 안내하고 받는 것은 정당합니다." },
+      { id: 64, category: "운송서비스", question: "여객자동차 운수사업법상 택시운전자격증명 게시 위치로 올바른 곳은?", options: ["운전석 글로브박스(서랍) 안", "승객이 잘 볼 수 있는 앞좌석 조수석 앞 대시보드 또는 지정된 게시 위치", "트렁크 내부", "운전자 지갑 속"], answer: 1, explanation: "택시운전자격증명은 승객이 쉽게 확인할 수 있도록 차량 내부 지정 위치(대시보드 우측 등)에 항상 게시해야 합니다." },
+      { id: 65, category: "운송서비스", question: "택시 차량 내 흡연에 관한 규정으로 옳은 것은?", options: ["승객이 없으면 운전자는 차 안에서 흡연할 수 있다.", "승객이 동의하면 흡연할 수 있다.", "승객 탑승 여부와 관계없이 택시 안에서는 운전자와 승객 모두 금연해야 한다.", "전자담배는 택시 안에서 허용된다."], answer: 2, explanation: "여객자동차 운수사업법상 택시운수종사자는 승객 유무와 관계없이 차 안에서 흡연(전자담배 포함)이 금지됩니다." },
+      { id: 66, category: "운송서비스", question: "승객이 하차한 후 뒷좌석에서 휴대전화나 지갑 등 분실물을 발견했을 때의 올바른 처리 방법은?", options: ["며칠간 개인적으로 보관하다가 연락이 없으면 처분한다.", "즉시 소속 회사(법인택시)나 경찰서(유실물센터), 대중교통 통합분실물센터 등에 신고·인계한다.", "다음 승객에게 대신 찾아주라고 맡긴다.", "분실물을 돌려주는 대가로 법정 보상금 이상의 무리한 사례금을 요구한다."], answer: 1, explanation: "습득물은 즉시 유실물 신고 및 인계 절차를 밟아야 하며, 임의 보관·처분 시 점유이탈물횡령죄로 처벌받을 수 있습니다." },
+      { id: 67, category: "운송서비스", question: "승객이 요금 결제 후 영수증 발급을 요청했을 때 운전자의 올바른 대응은?", options: ["현금 결제는 영수증을 발급할 수 없다고 거절한다.", "현금·카드 결제 여부와 관계없이 영수증을 발급해 주어야 한다.", "영수증 용지가 없으면 다음 날 우편으로 보낸다고 한다.", "영수증 발급 시 추가 수수료를 요구한다."], answer: 1, explanation: "승객이 영수증 발급을 요청하면 현금·카드 구분 없이 반드시 발급해야 하며, 운행 전 용지 잔량을 미리 점검해야 합니다." },
+      { id: 68, category: "운송서비스", question: "휠체어를 이용하는 장애인 승객이 탑승할 때 운전자의 바람직한 응대 태도는?", options: ["휠체어를 싣기 번거로우므로 다른 택시를 타라고 안내한다.", "차에서 내려 승객이 안전하게 탑승하도록 돕고, 휠체어를 접어 트렁크에 안전하게 실어준다.", "장애인 승객에게 추가 수하물 요금을 청구한다.", "운전석에 앉아 트렁크 버튼만 열어준다."], answer: 1, explanation: "교통약자 승객에게는 정중하고 배려심 있게 승하차 및 보조기구 적재를 도와드려야 합니다." },
+      { id: 69, category: "운송서비스", question: "시각장애인이 안내견을 동반하여 택시에 탑승하려 할 때의 올바른 조치는?", options: ["반려동물이므로 탑승을 거부한다.", "장애인복지법에 따라 정당한 사유 없이 안내견 동반 탑승을 거부해서는 안 되며, 친절히 안내한다.", "안내견은 반드시 트렁크에 태워야 한다.", "안내견 추가 요금을 받는다."], answer: 1, explanation: "장애인 보조견 표지를 붙인 안내견의 대중교통 탑승을 정당한 사유 없이 거부하면 장애인복지법 위반으로 과태료 처분을 받습니다." },
+      { id: 70, category: "운송서비스", question: "외국인 승객이 탑승하여 목적지를 영어로 말하거나 지도 앱을 보여줄 때의 올바른 응대 방법은?", options: ["의사소통이 어렵다는 이유로 하차를 요구한다.", "침착하게 목적지 주소나 지도를 확인하고, 필요 시 번역 앱이나 통역 서비스(bbb코리아 등)를 활용하여 정확히 안내한다.", "외국인은 지리를 모르므로 먼 길로 돌아간다.", "미터기를 끄고 달러로 임의 요금을 제시한다."], answer: 1, explanation: "외국인 승객에게도 동일하게 미터기를 사용하고, 번역 앱·지도 확인 등으로 친절하고 공정하게 운송서비스를 제공해야 합니다." },
+      { id: 71, category: "운송서비스", question: "승객이 탑승했을 때 가장 바람직한 첫인사 및 출발 절차는?", options: ["말없이 목적지만 쳐다보고 급출발한다.", "밝은 표정으로 인사하고 목적지를 정확히 확인한 뒤, 승객이 안전띠를 매고 문이 완전히 닫힌 것을 확인하고 부드럽게 출발한다.", "출발하면서 라디오 볼륨을 최대로 높인다.", "승객이 타자마자 개인적인 정치 이야기를 시작한다."], answer: 1, explanation: "친절한 인사, 목적지 복창 확인, 안전띠 안내 및 부드러운 출발은 택시 서비스의 기본입니다." },
+      { id: 72, category: "운송서비스", question: "승객이 원하는 특정 경로(예: 강변북로 대신 내부순환로 이용)를 요청했을 때 운전자의 올바른 대응은?", options: ["운전자 마음대로 평소 다니던 길로 간다.", "승객의 요청 경로를 존중하여 운행하되, 교통 정체나 통제 등 특이사항이 있으면 사전에 친절히 안내하고 동의를 구한다.", "요금이 적게 나오므로 거절한다.", "아무 말 없이 반대 방향으로 간다."], answer: 1, explanation: "승객이 지정한 경로를 우선 존중하고, 도로 사정상 변경이 필요할 때는 반드시 사전에 설명하고 동의를 얻어야 분쟁을 예방할 수 있습니다." },
+      { id: 73, category: "운송서비스", question: "임산부나 노약자 승객을 태우고 운행할 때 가장 신경 써야 할 운행 서비스는?", options: ["최대한 빨리 도착하기 위해 급가속과 급차로 변경을 한다.", "급출발·급제동·급회전을 피하고 부드럽게 주행하며, 하차 시에도 안전한 곳에 정차하여 천천히 내리도록 배려한다.", "에어컨을 무조건 최강으로 튼다.", "목적지 근처 교차로 한가운데에 내려준다."], answer: 1, explanation: "임산부와 노약자는 작은 충격에도 위험할 수 있으므로 부드러운 주행과 안전한 승하차 위치 선정이 매우 중요합니다." },
+      { id: 74, category: "운송서비스", question: "승객이 하차할 때 운전자가 반드시 확인하고 안내해야 할 사항으로 옳은 것은?", options: ["보도(인도) 쪽 안전한 곳에 정차하고, 후방에서 오는 오토바이·자전거 등을 확인하여 안전하게 하차하도록 안내하며 소지품 확인을 당부한다.", "도로 1차로에 정차하고 빨리 내리라고 재촉한다.", "결제가 끝나면 승객이 문에서 발을 떼기 전에 출발한다.", "뒷좌석 문은 승객이 알아서 열도록 방치하고 주변을 살피지 않는다."], answer: 0, explanation: "안전한 정차 위치 확보, 개문 사고(도어링) 예방 확인, 놓고 내리는 물건 확인 안내는 하차 서비스의 핵심입니다." },
+      { id: 75, category: "운송서비스", question: "운행 중 승객과 요금이나 경로 문제로 의견 충돌(불만)이 발생했을 때 가장 바람직한 대처 태도는?", options: ["큰 소리로 맞대응하며 승객을 내리게 한다.", "감정을 자제하고 승객의 불만을 끝까지 경청한 뒤, 내비게이션·미터기 기록 등 객관적 근거를 바탕으로 차분하고 정중하게 설명한다.", "차량을 도로 한가운데 세우고 시동을 끈다.", "승객의 말을 무시하고 계속 음악을 크게 튼다."], answer: 1, explanation: "경청과 공감, 객관적 근거에 기반한 차분한 설명이 민원과 분쟁을 최소화하는 최선의 방법입니다." },
+      { id: 76, category: "운송서비스", question: "택시 승객이 신용카드 또는 교통카드로 요금을 결제하려 할 때 운전자의 의무는?", options: ["소액(기본요금)은 카드 결제를 거부하고 현금을 요구할 수 있다.", "카드 결제 단말기 고장 등 정당한 사유가 없는 한 금액에 관계없이 카드 결제를 수락해야 한다.", "카드 결제 시 10%의 수수료를 추가로 받는다.", "야간에는 현금만 받는다."], answer: 1, explanation: "여객자동차 운수사업법 및 여신전문금융업법상 소액이라는 이유로 카드 결제를 거부하거나 수수료를 전가하는 행위는 불법입니다." },
+      { id: 77, category: "운송서비스", question: "택시 차내 쾌적한 환경 유지를 위한 관리 방법으로 적절하지 않은 것은?", options: ["수시로 창문을 열어 환기하고 실내 먼지와 쓰레기를 정리한다.", "에어컨·히터 온도를 승객의 쾌적함에 맞게 적절히 조절한다.", "매우 강한 향의 방향제를 여러 개 두어 냄새를 덮는다.", "시트와 바닥 매트를 청결하게 관리한다."], answer: 2, explanation: "지나치게 강한 방향제는 승객에게 두통이나 멀미를 유발할 수 있으므로 은은하거나 무향으로 유지하고 환기를 자주 하는 것이 좋습니다." },
+      { id: 78, category: "운송서비스", question: "승객이 차 안에서 휴대전화로 통화하고 있을 때 운전자의 적절한 매너는?", options: ["라디오나 음악 소리를 줄여 통화에 방해가 되지 않도록 배려한다.", "승객의 통화 내용에 끼어들어 참견한다.", "경적을 자주 울린다.", "통화를 끊으라고 요구한다."], answer: 0, explanation: "승객이 통화할 때는 오디오 볼륨을 낮추어 조용한 환경을 만들어 주는 것이 세심한 서비스 매너입니다." },
+      { id: 79, category: "운송서비스", question: "승객이 큰 여행용 캐리어를 가지고 탑승할 때 운전자의 바람직한 서비스는?", options: ["트렁크가 지저분하므로 뒷좌석에 그냥 올리라고 한다.", "트렁크를 미리 정리해 두고, 직접 내려서 캐리어를 안전하게 싣고 내리는 것을 도와준다.", "짐이 많다는 이유로 승차를 거부한다.", "수하물 적재 비용을 별도로 청구한다."], answer: 1, explanation: "트렁크를 항상 깨끗하게 비워두고 승객의 큰 짐을 직접 싣고 내려드리는 것은 고객 만족도를 크게 높이는 서비스입니다." },
+      { id: 80, category: "운송서비스", question: "주취(만취) 승객이 탑승했을 때 안전하고 슬기로운 대응 방법은?", options: ["운전 중 뒤돌아보며 언쟁을 벌인다.", "목적지를 명확히 확인하고, 운행 중 폭언·폭행 등 위험 상황이 발생하면 안전한 곳에 정차하여 112에 신고한다.", "만취 승객을 한적한 외곽 도로에 내려주고 떠난다.", "요금을 원래 금액보다 2배 더 받는다."], answer: 1, explanation: "운전자 폭행은 특정범죄 가중처벌법 대상이므로 위험 시 즉시 안전 정차 후 경찰에 도움을 요청해야 하며, 정상 요금과 안전 귀가를 지원해야 합니다." },
+      { id: 81, category: "운송서비스", question: "여객자동차 운수사업법상 택시 '도중하차' 강요 행위에 대한 설명으로 옳은 것은?", options: ["교대시간이 다 되었으면 승객을 중간에 내려줘도 된다.", "정당한 사유 없이 승객을 목적지까지 태워주지 않고 중간에 내리게 하는 것은 법규 위반(행정처분 대상)이다.", "길이 막히면 승객을 중간에 내려줄 수 있다.", "요금을 안 받으면 도중하차시켜도 된다."], answer: 1, explanation: "정당한 사유 없는 도중하차 강요는 여객자동차 운수사업법 위반으로 과태료 등 행정처분 대상입니다." },
+      { id: 82, category: "운송서비스", question: "운행 중 운전자의 휴대전화 사용 및 DMB·동영상 시청에 대한 설명으로 옳은 것은?", options: ["승객이 조용히 있으면 운전 중 영상을 봐도 된다.", "운전 중 동영상 시청 및 휴대전화 조작은 승객의 안전을 위협하는 중대한 법규 위반이므로 절대 금지된다.", "신호 대기 중에는 DMB를 켜고 주행해도 된다.", "내비게이션 화면에서 영화를 틀어두는 것은 괜찮다."], answer: 1, explanation: "운전 중 영상물 시청은 전방 주시 태만으로 대형 사고를 유발하며 도로교통법 위반입니다." },
+      { id: 83, category: "운송서비스", question: "택시운수종사자가 승객에게 대화를 건넬 때의 올바른 화법으로 가장 적절한 것은?", options: ["승객의 사생활이나 종교·정치 성향을 캐묻는다.", "승객이 대화를 원하지 않는 눈치면 조용히 운전에 집중하고, 대화 시에는 정중한 존댓말을 사용한다.", "나이가 어려 보이는 승객에게는 반말을 사용한다.", "다른 손님에 대한 험담을 한다."], answer: 1, explanation: "모든 승객에게 나이와 무관하게 정중한 존댓말을 사용하고, 휴식을 원하는 승객을 배려하는 것이 기본 예절입니다." },
+      { id: 84, category: "운송서비스", question: "택시 승차대(승강장)에서 손님을 태울 때의 올바른 질서 유지는?", options: ["앞차를 추월하여 먼저 승객을 태운다.", "승차대 대기 순서대로 질서 있게 정차하여 승객을 태운다.", "승차대 밖 2차로에서 손님을 불러 태운다.", "단거리 손님은 뒤차로 넘긴다."], answer: 1, explanation: "택시 승차대에서는 선착순 질서를 지키며 호객행위나 끼어들기를 하지 않아야 합니다." },
+      { id: 85, category: "운송서비스", question: "유료도로(고속도로, 터널 등)를 통과할 때 통행료 부담에 대한 올바른 안내는?", options: ["승객에게 알리지 않고 유료도로로 진입한 뒤 나중에 요금을 청구한다.", "유료도로 이용 여부를 승객에게 사전에 안내하고 동의를 구한 뒤, 실제 발생한 통행료(실비)만 청구한다.", "유료도로 통행료는 무조건 운전자가 부담한다.", "통행료의 2배를 청구한다."], answer: 1, explanation: "유료도로 이용 시 사전 안내와 동의를 구하고, 하이패스·현금 등 실제 발생한 통행료만 정확히 청구해야 합니다." },
+
+      // ==================== [86~100] 서울 지리 ====================
+      { id: 86, category: "서울 지리", question: "서울 한강 교량 중 서쪽에서 동쪽 순서로 올바르게 배열된 것은?", options: ["양화대교 → 마포대교 → 한남대교 → 잠실대교", "잠실대교 → 한남대교 → 마포대교 → 양화대교", "한남대교 → 양화대교 → 잠실대교 → 마포대교", "마포대교 → 양화대교 → 잠실대교 → 한남대교"], answer: 0, explanation: "한강 교량은 서쪽(김포·강서 방향)에서 동쪽(강동·구리 방향)으로 양화대교 → 서강대교 → 마포대교 → 원효대교 → 한강대교 → 동작대교 → 반포대교 → 한남대교 → 동호대교 → 성수대교 → 영동대교 → 청담대교 → 잠실대교 순으로 위치합니다." },
+      { id: 87, category: "서울 지리", question: "한강 남단을 따라 동서로 길게 이어지며, 김포공항·여의도·반포·잠실·강동 지역을 연결하는 서울의 대표적인 자동차전용도로는?", options: ["강변북로", "올림픽대로", "동부간선도로", "북부간선도로"], answer: 1, explanation: "올림픽대로는 한강 남단을 동서로 연결하는 핵심 간선도로이며, 강변북로는 한강 북단을 동서로 연결합니다." },
+      { id: 88, category: "서울 지리", question: "한강 북단을 따라 고양(자유로)에서 마포·용산·성동·광진·구리 방향을 동서로 연결하는 자동차전용도로는?", options: ["올림픽대로", "강변북로", "서부간선도로", "강남순환로"], answer: 1, explanation: "강변북로는 한강 북쪽 강변을 따라 동서로 이어지는 주요 자동차전용도로입니다." },
+      { id: 89, category: "서울 지리", question: "서울의 주요 기차역 중 KTX·SRT가 아닌 'SRT(수서고속철도)'의 시종착역으로 강남구 수서동에 위치한 역은?", options: ["서울역", "용산역", "수서역", "청량리역"], answer: 2, explanation: "SRT는 강남구 수서역에서 출발·도착하며, KTX는 주로 서울역·용산역·청량리역 등에서 운행됩니다." },
+      { id: 90, category: "서울 지리", question: "서울의 주요 고속·시외버스터미널과 그 소재 자치구가 올바르게 연결된 것은?", options: ["서울고속버스터미널(경부·영동선) - 서초구 반포동", "동서울종합터미널 - 강남구 삼성동", "서울남부터미널 - 송파구 잠실동", "센트럴시티터미널(호남선) - 영등포구 여의도동"], answer: 0, explanation: "서울고속버스터미널과 센트럴시티는 서초구 반포동, 서울남부터미널은 서초구 서초동, 동서울종합터미널은 광진구 구의동(강변역 앞)에 위치합니다." },
+      { id: 91, category: "서울 지리", question: "김포국제공항이 위치한 서울특별시 자치구로 옳은 것은?", options: ["양천구", "강서구", "구로구", "영등포구"], answer: 1, explanation: "김포국제공항은 서울특별시 강서구 방화동(하늘길)에 위치해 있습니다." },
+      { id: 92, category: "서울 지리", question: "서울의 주요 대형병원과 그 소재 자치구가 잘못 연결된 것은?", options: ["서울대학교병원 - 종로구 연건동", "서울아산병원 - 송파구 풍납동", "삼성서울병원 - 강남구 일원동", "세브란스병원(신촌) - 강동구 천호동"], answer: 3, explanation: "세브란스병원(신촌)은 서대문구 신촌동에 위치해 있습니다." },
+      { id: 93, category: "서울 지리", question: "성산대교 북단에서 홍은·정릉·길음·월곡을 거쳐 성동구(성수동) 방면으로 이어지는 서울 북부 순환 자동차전용도로는?", options: ["내부순환로", "동부간선도로", "서부간선도로", "남부순환로"], answer: 0, explanation: "내부순환로는 서울 강북 도심 외곽을 반원형으로 감싸며 성산~홍은~정릉~월곡~성동을 연결하는 고가 자동차전용도로입니다." },
+      { id: 94, category: "서울 지리", question: "중랑천을 따라 의정부·노원·중랑·동대문·성동구(성수동) 및 강남(수서) 방향을 남북으로 연결하는 주요 간선도로는?", options: ["서부간선도로", "동부간선도로", "올림픽대로", "강변북로"], answer: 1, explanation: "동부간선도로는 중랑천 변을 따라 서울 동북부(노원·도봉·중랑·동대문)와 강남·성동을 연결하는 핵심 남북 간선도로입니다." },
+      { id: 95, category: "서울 지리", question: "서울특별시청이 위치한 자치구와 가장 가까운 지하철역은?", options: ["중구 · 시청역(1·2호선)", "종로구 · 광화문역(5호선)", "용산구 · 삼각지역(4·6호선)", "강남구 · 강남역(2호선)"], answer: 0, explanation: "서울특별시청은 중구 태평로1가(세종대로 110)에 있으며 지하철 1·2호선 시청역과 바로 연결됩니다." },
+      { id: 96, category: "서울 지리", question: "서울의 주요 교량 중 용산구 한남동과 강남구 신사동을 연결하며 경부고속도로(한남IC)와 직결되는 다리는?", options: ["마포대교", "한남대교", "성수대교", "천호대교"], answer: 1, explanation: "한남대교는 용산구 한남동과 강남구 신사동을 잇고 남단에서 경부고속도로(한남IC)로 바로 연결되는 서울의 핵심 교량입니다." },
+      { id: 97, category: "서울 지리", question: "서울의 주요 랜드마크 및 업무지구와 그 위치가 올바르게 연결된 것은?", options: ["코엑스(COEX) - 강남구 삼성동", "롯데월드타워 - 서초구 반포동", "국회의사당 - 마포구 상암동", "동대문디자인플라자(DDP) - 동대문구 청량리동"], answer: 0, explanation: "코엑스는 강남구 삼성동, 롯데월드타워는 송파구 신천동(잠실역), 국회의사당은 영등포구 여의도동, DDP는 중구 을지로7가(동대문역사문화공원역)에 위치합니다." },
+      { id: 98, category: "서울 지리", question: "안양천을 따라 성산대교 남단에서 양평·신도림·구로·금천(안양) 방면을 남북으로 연결하는 주요 간선도로는?", options: ["동부간선도로", "서부간선도로", "북부간선도로", "내부순환로"], answer: 1, explanation: "서부간선도로는 서울 서남부(영등포·양천·구로·금천)를 남북으로 관통하며 서해안고속도로와 연결됩니다." },
+      { id: 99, category: "서울 지리", question: "서울의 주요 기차역 중 중앙선·강릉선 KTX 및 경춘선 열차가 주로 발착하며 동대문구에 위치한 역은?", options: ["영등포역", "청량리역", "용산역", "수서역"], answer: 1, explanation: "청량리역은 동대문구 전농동에 위치하며 중앙선·강릉선 KTX, 경춘선, 수인분당선, 1호선 등이 교차하는 동북부 교통 허브입니다." },
+      { id: 100, category: "서울 지리", question: "남산 1호 터널과 남산 3호 터널은 서울 도심(중구)과 어느 지역을 연결하는 주요 터널인가?", options: ["은평구 방면", "용산구(한남동·이태원·반포대교 방면) 및 강남권", "노원구 방면", "강서구 방면"], answer: 1, explanation: "남산 1호 터널은 중구(을지로·퇴계로)와 용산구 한남동(한남대교 방면)을, 남산 3호 터널은 중구(회현동)와 용산구 이태원·반포대교 방면을 연결합니다." }
+    ];
+
+    // 전역 노출 (티스토리 안전버전 HTML 생성기에서 참조)
+    window.__TS_TAXI_QUESTIONS__ = TS_QUESTIONS;
+
+    const wrap = document.getElementById('ts-taxi-wrap');
+    if (!wrap) return;
+
+    const state = {
+      mode: 'study',
+      category: 'ALL',
+      wrongOnly: false,
+      search: '',
+      userAnswers: {}
+    };
+
+    const NUMS = ['①', '②', '③', '④'];
+    const listEl = wrap.querySelector('#tsQuestionList');
+    const emptyEl = wrap.querySelector('#tsEmptyState');
+    const statVisible = wrap.querySelector('#tsStatVisible');
+    const statAnswered = wrap.querySelector('#tsStatAnswered');
+    const statCorrect = wrap.querySelector('#tsStatCorrect');
+    const statWrong = wrap.querySelector('#tsStatWrong');
+    const statScore = wrap.querySelector('#tsStatScore');
+    const passBadge = wrap.querySelector('#tsPassBadge');
+    const searchInput = wrap.querySelector('#tsSearchInput');
+    const wrongOnlyChk = wrap.querySelector('#tsWrongOnly');
+    const resetBtn = wrap.querySelector('#tsBtnReset');
+
+    function getCatClass(cat) {
+      if (cat === '법규') return 'ts-cat-law';
+      if (cat === '안전운행') return 'ts-cat-safe';
+      if (cat === '운송서비스') return 'ts-cat-svc';
+      return 'ts-cat-geo';
+    }
+
+    function getFiltered() {
+      const kw = state.search.trim().toLowerCase();
+      return TS_QUESTIONS.filter(function (q) {
+        if (state.category !== 'ALL' && q.category !== state.category) return false;
+        if (state.wrongOnly) {
+          const p = state.userAnswers[q.id];
+          if (p === undefined || p === q.answer) return false;
+        }
+        if (kw) {
+          const hay = [q.question, q.explanation, q.category, String(q.id)].concat(q.options).join(' ').toLowerCase();
+          if (hay.indexOf(kw) === -1) return false;
+        }
+        return true;
+      });
+    }
+
+    function updateStats(visCount) {
+      let answered = 0, correct = 0, wrong = 0;
+      for (let i = 0; i < TS_QUESTIONS.length; i++) {
+        const q = TS_QUESTIONS[i];
+        const p = state.userAnswers[q.id];
+        if (p !== undefined) {
+          answered++;
+          if (p === q.answer) correct++;
+          else wrong++;
+        }
+      }
+      statVisible.textContent = visCount;
+      statAnswered.textContent = answered;
+      statCorrect.textContent = correct;
+      statWrong.textContent = wrong;
+      statScore.textContent = correct;
+
+      passBadge.classList.remove('pass', 'fail');
+      if (answered === 0) {
+        passBadge.textContent = '미응시 (60점 합격)';
+      } else if (correct >= 60) {
+        passBadge.textContent = '합격권 (60점 이상)';
+        passBadge.classList.add('pass');
+      } else {
+        passBadge.textContent = '불합격권 (60점 미만)';
+        passBadge.classList.add('fail');
+      }
+    }
+
+    function render() {
+      const items = getFiltered();
+      updateStats(items.length);
+
+      if (items.length === 0) {
+        listEl.innerHTML = '';
+        emptyEl.style.setProperty('display', 'block', 'important');
+        return;
+      }
+      emptyEl.style.setProperty('display', 'none', 'important');
+
+      const isStudy = state.mode === 'study';
+      const html = items.map(function (q) {
+        const picked = state.userAnswers[q.id];
+        const isAnswered = picked !== undefined;
+        let topStatus = '';
+        if (!isStudy && isAnswered) {
+          topStatus = picked === q.answer
+            ? '<span class="ts-tag ts-tag-ok">정답 ✓</span>'
+            : '<span class="ts-tag ts-tag-picked-no">오답 ✕</span>';
+        }
+
+        const optsHtml = q.options.map(function (opt, idx) {
+          const isAns = idx === q.answer;
+          const isPicked = picked === idx;
+          let cls = 'ts-opt';
+          let tag = '';
+
+          if (isStudy) {
+            if (isAns) {
+              cls += ' is-correct';
+              tag = '<span class="ts-tag ts-tag-ok">정답 ✓</span>';
+            } else {
+              cls += ' is-wrong-study';
+              tag = '<span class="ts-tag ts-tag-no">오답 ✕</span>';
+            }
+          } else if (isAnswered) {
+            if (isAns) {
+              cls += ' is-correct';
+              tag = '<span class="ts-tag ts-tag-ok">정답 ✓</span>';
+            } else if (isPicked) {
+              cls += ' is-wrong-picked';
+              tag = '<span class="ts-tag ts-tag-picked-no">내 선택 (오답 ✕)</span>';
+            } else {
+              cls += ' is-dim';
+            }
+          }
+
+          return '<button type="button" class="' + cls + '" data-qid="' + q.id + '" data-opt="' + idx + '"' + (isStudy ? ' disabled' : '') + '>' +
+            '<span class="ts-opt-left"><span class="ts-opt-num">' + NUMS[idx] + '</span><span>' + opt + '</span></span>' +
+            tag + '</button>';
+        }).join('');
+
+        const expHtml = (isStudy || isAnswered)
+          ? '<div class="ts-exp"><strong>[핵심 해설]</strong> ' + q.explanation + '</div>'
+          : '';
+
+        return '<div class="ts-card">' +
+          '<div class="ts-card-top">' +
+            '<div class="ts-card-meta">' +
+              '<span class="ts-qnum">' + q.id + '번</span>' +
+              '<span class="ts-cat ' + getCatClass(q.category) + '">' + q.category + '</span>' +
+            '</div>' +
+            topStatus +
+          '</div>' +
+          '<p class="ts-qtext">' + q.question + '</p>' +
+          '<div class="ts-options">' + optsHtml + '</div>' +
+          expHtml +
+        '</div>';
+      }).join('');
+
+      listEl.innerHTML = html;
+    }
+
+    // 이벤트 연결
+    wrap.querySelectorAll('[data-ts-mode]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        state.mode = btn.getAttribute('data-ts-mode');
+        wrap.querySelectorAll('[data-ts-mode]').forEach(function (b) {
+          b.classList.toggle('active', b === btn);
+        });
+        render();
+      });
+    });
+
+    wrap.querySelector('#tsCatTabs').addEventListener('click', function (e) {
+      const btn = e.target.closest('[data-ts-cat]');
+      if (!btn) return;
+      state.category = btn.getAttribute('data-ts-cat');
+      wrap.querySelectorAll('[data-ts-cat]').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+      render();
+    });
+
+    searchInput.addEventListener('input', function (e) {
+      state.search = e.target.value;
+      render();
+    });
+
+    wrongOnlyChk.addEventListener('change', function (e) {
+      state.wrongOnly = e.target.checked;
+      render();
+    });
+
+    resetBtn.addEventListener('click', function () {
+      state.userAnswers = {};
+      state.wrongOnly = false;
+      wrongOnlyChk.checked = false;
+      render();
+    });
+
+    listEl.addEventListener('click', function (e) {
+      if (state.mode !== 'test') return;
+      const btn = e.target.closest('button[data-qid]');
+      if (!btn) return;
+      const qid = Number(btn.getAttribute('data-qid'));
+      const opt = Number(btn.getAttribute('data-opt'));
+      state.userAnswers[qid] = opt;
+      render();
+    });
+
+    render();
+  })();
+  </script>
+</body>
+</html>
